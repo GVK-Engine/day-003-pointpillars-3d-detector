@@ -1,4 +1,4 @@
-# Day 3: PointPillars 3D Object Detector
+# PointPillars 3D Object Detector
 
 **Vamshikrishna Gadde | MS Robotics and Autonomous Systems, ASU, Dec 2026**
 
@@ -6,7 +6,7 @@
 
 ## The Problem
 
-The Day 1 pipeline groups LiDAR points geometrically. It cannot tell the difference between a parked car and a trash bag. It cannot detect a pedestrian with too few points. It cannot handle partial occlusion.
+The earlier geometric LiDAR pipeline groups points by distance alone. It cannot tell the difference between a parked car and a trash bag. It cannot detect a pedestrian with too few points. It cannot handle partial occlusion.
 
 Geometry alone is not enough. A neural network that has seen thousands of examples learns what a car looks like in 3D space, what a pedestrian looks like, what a cyclist looks like. It generalizes. It handles edge cases.
 
